@@ -1,0 +1,366 @@
+/* ========================================
+   GENERAL STYLING
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.header {
+    background-color: #0f766e;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    font-size: 15px;
+}
+
+/* ========================================
+   MAIN CONTAINER
+======================================== */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+.map-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0f766e;
+}
+
+/* ========================================
+   SEARCH BAR
+======================================== */
+
+.search-container {
+    position: relative;
+    display: flex;
+    max-width: 600px;
+    margin: 0 auto 20px;
+    gap: 8px;
+}
+
+#locationSearch {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+#locationSearch:focus {
+    border-color: #0f766e;
+    box-shadow: 0 0 5px rgba(15, 118, 110, 0.3);
+}
+
+#clearSearch {
+    padding: 12px 18px;
+    border: none;
+    background-color: #64748b;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#clearSearch:hover {
+    background-color: #475569;
+}
+
+/* ========================================
+   SEARCH RESULTS
+======================================== */
+
+.search-results {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 65px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 5px;
+    z-index: 1000;
+    max-height: 250px;
+    overflow-y: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.search-result-item {
+    padding: 13px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+}
+
+.search-result-item:hover {
+    background-color: #f0fdfa;
+    color: #0f766e;
+}
+
+.search-result-item:last-child {
+    border-bottom: none;
+}
+
+.no-results {
+    padding: 13px 15px;
+    color: #777;
+}
+
+/* ========================================
+   LOCATION DROPDOWN
+======================================== */
+
+.dropdown-container {
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+.dropdown-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+#locationDropdown {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* ========================================
+   MAP
+======================================== */
+
+#mymap {
+    width: 100%;
+    height: 600px;
+    border: 2px solid #0f766e;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+/* ========================================
+   CUSTOM MAP MARKERS
+======================================== */
+
+.nbsc-marker {
+    background-color: #16a34a;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.jollibee-marker {
+    background-color: #dc2626;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Government marker */
+.church-marker {
+    background-color: #2563eb;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.house-marker {
+    background-color: #00eeff;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.highSchool-marker {
+    background-color: #ff00c8;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.pineapple-marker {
+    background-color: #facc15;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.friend2-marker {
+    background-color: #ff8800;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.municipal-marker {
+    background-color: #171324;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.friend-marker {
+    background-color: #6e05a3;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+.Bootcamp-marker {
+    background-color: #66db00;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* ========================================
+   POPUP
+======================================== */
+
+.leaflet-popup-content {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.popup-title {
+    font-weight: bold;
+    font-size: 16px;
+    color: #0f766e;
+    margin-bottom: 5px;
+}
+
+/* ========================================
+   MAP BUTTONS
+======================================== */
+
+.map-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.map-controls button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #0f766e;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.map-controls button:hover {
+    background-color: #115e59;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.footer {
+    text-align: center;
+    background-color: #134e4a;
+    color: white;
+    padding: 18px;
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    #mymap {
+        height: 450px;
+    }
+
+    .search-container {
+        flex-wrap: wrap;
+    }
+
+    #locationSearch {
+        width: 100%;
+    }
+
+    .map-controls button {
+        flex: 1;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    #mymap {
+        height: 400px;
+    }
+
+    .map-controls {
+        flex-direction: column;
+    }
+
+    .map-controls button {
+        width: 100%;
+    }
+
+}

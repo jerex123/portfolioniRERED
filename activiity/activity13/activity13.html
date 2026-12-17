@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Leaflet Interactive Location Map</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js" defer></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Location Map</h1>
+        <p>Interactive Map using LeafletJS</p>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <section class="map-section">
+
+            <h2>Find a Location</h2>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+
+                <input type="text" id="locationSearch" placeholder="Search pinned locations..." autocomplete="off">
+
+                <button id="clearSearch" type="button">
+                    Clear
+                </button>
+
+                <!-- Search Results -->
+                <div id="searchResults" class="search-results"></div>
+
+            </div>
+
+            <!-- Location Dropdown -->
+            <div class="dropdown-container">
+
+                <label for="locationDropdown">
+                    Select a pinned location:
+                </label>
+
+                <select id="locationDropdown">
+                    <option value="">-- Choose Location --</option>
+                </select>
+
+            </div>
+
+            <!-- Map -->
+            <div id="mymap"></div>
+
+            <!-- Map Controls -->
+            <div class="map-controls">
+
+                <button id="zoomOutBtn" type="button">
+                    Zoom Out
+                </button>
+
+                <button id="showAllBtn" type="button">
+                    Show All Locations
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            Powered by LeafletJS and OpenStreetMap
+        </p>
+    </footer>
+</body>
+
+</html>
